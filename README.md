@@ -1,6 +1,6 @@
 <div align="center">
 
-# Salut, moi c'est Tiba 👋
+# Salut, moi c'est REGAL 👋
 
 ### ⚡ Vibe codeur · Concepteur de solutions logistiques 🇨🇮
 
