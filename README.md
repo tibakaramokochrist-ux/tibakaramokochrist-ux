@@ -21,6 +21,12 @@ Un outil de capture d'écran pour Windows, pensé pour les vidéastes : photo ou
 
 **[⬇️ Télécharger](https://github.com/tibakaramokochrist-ux/CadreCapture/releases/latest)** · C# · gratuit, licence MIT
 
+### 🎓 [Dabord](https://github.com/tibakaramokochrist-ux/dabord)
+
+D'abord tes tâches, ensuite les réseaux. Une application Windows pour les étudiants : elle bloque les réseaux et les jeux tant que la journée n'est pas finie, compte le temps d'écran et lit l'emploi du temps depuis un fichier Excel, Word ou PDF.
+
+**[⬇️ Télécharger](https://github.com/tibakaramokochrist-ux/dabord/releases/latest)** · C# · gratuit, *code privé*
+
 ### 🤖 REGAL, les bots WhatsApp
 
 Des bots que chacun installe sur son propre WhatsApp, hébergés sur mon serveur Linux. *Code privé.*
