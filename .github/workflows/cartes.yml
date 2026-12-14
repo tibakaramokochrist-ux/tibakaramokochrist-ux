@@ -1,0 +1,31 @@
+name: Cartes du profil
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/cartes.yml']
+permissions:
+  contents: write
+concurrency: cartes
+jobs:
+  dessiner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dessiner les cartes
+        run: node scripts/cartes.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFIL: ${{ github.repository_owner }}
+      - name: Enregistrer si quelque chose a changé
+        run: |
+          git add cartes
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mise à jour des cartes"
+          git pull --rebase
+          git push

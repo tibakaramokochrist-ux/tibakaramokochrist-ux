@@ -1,63 +1,53 @@
 <div align="center">
 
+<img src="cartes/gauche.svg" width="400" alt="Mon compte GitHub en chiffres : dépôts, étoiles, commits par heure et par jour">
+<img src="cartes/droite.svg" width="400" alt="Calendrier de mes contributions, langages les plus utilisés, projets récents">
+
+<img src="https://skillicons.dev/icons?i=js,nodejs,ts,react,html,css,cs,py,powershell,bash,linux,windows,git,github,githubactions,threejs&perline=8" alt="JavaScript, Node.js, TypeScript, React, HTML, CSS, C#, Python, PowerShell, Bash, Linux, Windows, Git, GitHub, GitHub Actions, Three.js">
+
 # Salut, moi c'est REGAL 👋
 
-### ⚡ Vibe codeur · Concepteur de solutions logistiques 🇨🇮
+**Vibe codeur · Concepteur de solutions logistiques 🇨🇮**
 
-*Je transforme des idées en outils qui marchent, pour les commerçants, les entreprises et les communautés.*
-
-![Abidjan](https://img.shields.io/badge/📍-Abidjan%2C%20Côte%20d'Ivoire-ff8c00)
-![WhatsApp](https://img.shields.io/badge/Bots-WhatsApp-25D366?logo=whatsapp&logoColor=white)
-![IA](https://img.shields.io/badge/IA-locale%20%26%20automatisation-8A2BE2)
+Je transforme des idées en outils qui marchent.
 
 </div>
 
----
+## Ce que je construis
 
-## 🚀 Ce que je construis
+### 📸 [CadreCapture](https://github.com/tibakaramokochrist-ux/CadreCapture)
 
-### 🤖 Shannon · l'IA ivoirienne qui vit dans WhatsApp
-Un bot WhatsApp complet, sur mon propre serveur Linux :
-- 🛒 **vendeuse automatique** pour les commerçants : catalogue, prix, commandes, livraisons ;
-- 🌸 **assistante** au quotidien : notes, dépenses, recherche, stickers, vidéos ;
-- 🛡️ **SECURITY GUARD** : 40 contre-mesures pour protéger les groupes ;
-- 🧠 **IA 100 % locale** qui apprend à parler comme chez nous, sans service d'IA en ligne ;
-- 🔒 la vie privée d'abord : rien n'est noté sans accord.
+Un outil de capture d'écran pour Windows, pensé pour les vidéastes : photo ou vidéo, en 9:16 ou en cadre libre, avec une poche pour glisser ses captures dans son montage.
 
-*Projet privé, démo sur demande.*
+**[⬇️ Télécharger](https://github.com/tibakaramokochrist-ux/CadreCapture/releases/latest)** · C# · gratuit, licence MIT
 
-### 🍎 [Blox Fruit Market](https://github.com/tibakaramokochrist-ux/blox-fruitmarket)
-Un site web pour la communauté Blox Fruits.
+### 🤖 REGAL, les bots WhatsApp
 
-### 🎬 Regal · Shorts animés en code
-Des vidéos courtes (anecdotes, horreur) entièrement générées en code : personnages, caméra, montage.
+Des bots que chacun installe sur son propre WhatsApp, hébergés sur mon serveur Linux. *Code privé.*
+
+| Bot | Pour quoi faire |
+|---|---|
+| **Ayanokoji-MD** | Les étudiants : fichiers de la classe rangés par matière, PDF, Word, rappels d'examen |
+| **Benimaru66** | Médias, stickers, PDF, et des outils pour vérifier un lien suspect |
+| **Benimaru V2** | Tout Benimaru66, plus la protection des groupes : anti-spam, anti-lien piégé, verrouillage d'urgence |
+| **Orochimaru** et **Kurama** | Bientôt |
+
+### 🍎 [Blox Market](https://github.com/tibakaramokochrist-ux/blox-fruitmarket)
+
+Une boutique Blox Fruits avec commande par WhatsApp.
+
+### 🎬 Regal, les Shorts animés en code
+
+Des vidéos courtes (anecdotes, horreur) générées en code : personnages, caméra, montage. *Code privé.*
 
 ### ⚽ Bot de paris sportifs
-Analyse et automatisation autour des matchs.
 
----
+Analyse et automatisation autour des matchs. *Code privé.*
 
-## 🧰 Mes outils
+## Ma façon de travailler
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![WhatsApp](https://img.shields.io/badge/Baileys-25D366?logo=whatsapp&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+> Je pars du **besoin réel**, je construis vite avec l'IA, et je ne lâche pas tant que ça ne marche pas **pour de vrai**.
 
-## 💡 Ma façon de travailler
+Un projet, un besoin, une idée ? **Écris-moi ici sur GitHub.**
 
-> Je pars du **besoin réel** (un commerçant, une livraison, un client sur WhatsApp),
-> je construis vite avec l'IA, et je ne lâche pas tant que ça ne marche pas **pour de vrai**.
-
----
-
-<div align="center">
-
-### 🤝 Un projet, un besoin, une idée ?
-
-**Écris-moi ici sur GitHub, et si mon travail te plaît, recommande-moi** 🙏
-
-</div>
+<sub>Les chiffres du haut viennent de mes dépôts publics et se mettent à jour chaque jour, avec [ce script](scripts/cartes.mjs).</sub>
